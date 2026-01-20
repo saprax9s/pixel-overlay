@@ -1,0 +1,10 @@
+PySide6==6.7.0
+
+
+#NOTE: PROJECT BUILT ON PYTHON 3.13.11
+
+#built in:
+#datetime
+#calendar
+#sys
+#os
